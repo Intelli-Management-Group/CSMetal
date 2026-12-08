@@ -5,7 +5,7 @@
     <?php include '../inc/HTMLhead.php'; ?>
     <title>CS Metal Molds & Tools | Custom Design & Manufacturing</title>
     <meta name="description" content="CS Metal provides expert mold and tool design and manufacturing, ensuring high-quality, durable, and precise tooling for your custom metal projects.">
-    <link rel="stylesheet" href="css/mold&tool.css">
+    <link rel="stylesheet" href="<?= $base_prefix ?>css/mold&tool.css">
 </head>
 
 <body>
@@ -32,17 +32,17 @@
             </div>
             <div class="row section-padding padding-bottom">
                 <div class="col-sm-12 col-md-4 d-flex flex-column">
-                    <img src="img/Solution/mold&tool/icon_custom_solution.svg" alt="Custom Solutions" class="icon">
+                    <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_custom_solution.svg" alt="Custom Solutions" class="icon">
                     <h5>Custom Solutions</h5>
                     <p class="mb-0">Partner with our engineers to create tools and dies tailored to your needs. From appliance parts to consumer goods, we deliver solutions optimized for efficiency, durability, and industry standards.</p>
                 </div>
                 <div class="col-sm-12 col-md-4 d-flex flex-column">
-                    <img src="img/Solution/mold&tool/icon_design&Manufacturing.svg" alt="Integrated Design & Manufacturing" class="icon">
+                    <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_design&Manufacturing.svg" alt="Integrated Design & Manufacturing" class="icon">
                     <h5>Integrated Design & Manufacturing</h5>
                     <p class="mb-0">From concept to production, we integrate workflows in-house, reducing lead times and ensuring quality. Our advanced tech enable seamless transitions, eliminating delays to accelerate time-to-market.</p>
                 </div>
                 <div class="col-sm-12 col-md-4 d-flex flex-column">
-                    <img src="img/Solution/mold&tool/icon_Innovation&Precision.svg" alt="Innovation & Precision" class="icon">
+                    <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_Innovation&Precision.svg" alt="Innovation & Precision" class="icon">
                     <h5>Innovation & Precision</h5>
                     <p class="mb-0">Leveraging decades of expertise, advanced software (AutoCAD, SolidWorks), and imported machinery (wire-cut machines with 750x400mm workspace), we deliver cutting-edge tooling solutions.</p>
                 </div>
@@ -115,49 +115,49 @@
             <div class="horizontal-scroll">
                 <div class="section active">
                     <div class="mold-icon-wrapper">
-                        <img src="img/Solution/mold&tool/icon_process_1.svg" alt="step 1" class="mold-icon">
+                        <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_process_1.svg" alt="step 1" class="mold-icon">
                     </div>
                     <h5>Received Samples/Drawing</h5>
                 </div>
 
                 <div class="section">
                     <div class="mold-icon-wrapper">
-                        <img src="img/Solution/mold&tool/icon_process_2.svg" alt="step 2" class="mold-icon">
+                        <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_process_2.svg" alt="step 2" class="mold-icon">
                     </div>
                     <h5>Communicate Design Targets</h5>
                 </div>
 
                 <div class="section">
                     <div class="mold-icon-wrapper">
-                        <img src="img/Solution/mold&tool/icon_process_3.svg" alt="step 4" class="mold-icon">
+                        <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_process_3.svg" alt="step 4" class="mold-icon">
                     </div>
                     <h5>Tooling DFM (Design for Manufacturing)</h5>
                 </div>
 
                 <div class="section">
                     <div class="mold-icon-wrapper">
-                        <img src="img/Solution/mold&tool/icon_process_4.svg" alt="step 4" class="mold-icon">
+                        <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_process_4.svg" alt="step 4" class="mold-icon">
                     </div>
                     <h5>Development</h5>
                 </div>
 
                 <div class="section">
                     <div class="mold-icon-wrapper">
-                        <img src="img/Solution/mold&tool/icon_process_5.svg" alt="step 5" class="mold-icon">
+                        <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_process_5.svg" alt="step 5" class="mold-icon">
                     </div>
                     <h5>Mold Production</h5>
                 </div>
 
                 <div class="section">
                     <div class="mold-icon-wrapper">
-                        <img src="img/Solution/mold&tool/icon_process_6.svg" alt="step 6" class="mold-icon">
+                        <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_process_6.svg" alt="step 6" class="mold-icon">
                     </div>
                     <h5>Mold & Product Certification</h5>
                 </div>
 
                 <div class="section">
                     <div class="mold-icon-wrapper">
-                        <img src="img/Solution/mold&tool/icon_process_7.svg" alt="step 7" class="mold-icon">
+                        <img src="<?= $base_prefix ?>img/Solution/mold&tool/icon_process_7.svg" alt="step 7" class="mold-icon">
                     </div>
                     <h5>Maintenance Plan</h5>
                 </div>
@@ -165,7 +165,7 @@
             <div class="progress-bar-container">
                 <div class="progress-bar"></div>
                 <div class="progress-bar-icon-wrapper">
-                    <img src="img/Generic/logo_emblem.png" alt="CSMetal" class="progress-bar-icon">
+                    <img src="<?= $base_prefix ?>img/Generic/logo_emblem.png" alt="CSMetal" class="progress-bar-icon">
                 </div>
             </div>
         </div>
@@ -175,7 +175,7 @@
     <?php include '../inc/footer.php'; ?>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="js/mold&tool.js"></script>
+    <script src="<?= $base_prefix ?>js/mold&tool.js"></script>
 </body>
 
 </html>

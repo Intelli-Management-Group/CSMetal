@@ -20,7 +20,7 @@
 
     <!-- banner -->
     <div class="banner-container" style="z-index: -1;">
-        <img src="img/Company/About/banner_company_awards.jpg" alt="about-banner" class="banner" style="object-position: 25% center;">
+        <img src="<?= $base_prefix ?>img/Company/About/banner_company_awards.jpg" alt="about-banner" class="banner" style="object-position: 25% center;">
     </div>
 
     <div class="container">
@@ -42,7 +42,7 @@
         </div>
 
         <div class="banner-container">
-            <img src="img/Company/About/img_1.png" alt="about" class="banner">
+            <img src="<?= $base_prefix ?>img/Company/About/img_1.png" alt="about" class="banner">
             <div class="col-md-4 solutions py-0">
                 <div style="padding: 35px 0 25px;">
                     <p class="mb-0"><span class="text-color">/ </span>Experience. Transparency. Results.</p>
@@ -119,17 +119,17 @@
         </div>
         <div class="row section-padding padding-bottom">
             <div class="col-sm-12 col-md-4 d-flex flex-column">
-                <img src="img/Company/About/icon_innovation.svg" alt="innovation" class="icon">
+                <img src="<?= $base_prefix ?>img/Company/About/icon_innovation.svg" alt="innovation" class="icon">
                 <h5>Innovation</h5>
                 <p class="mb-0 mt-auto">Embracing cutting-edge technology, we deliver innovative solutions that set industry standards.</p>
             </div>
             <div class="col-sm-12 col-md-4 d-flex flex-column">
-                <img src="img/Company/About/icon_quality.svg" alt="quality" class="icon">
+                <img src="<?= $base_prefix ?>img/Company/About/icon_quality.svg" alt="quality" class="icon">
                 <h5>Quality Excellence</h5>
                 <p class="mb-0 mt-auto">Through numerous tests, our products meet the highest standards in metal manufacturing.</p>
             </div>
             <div class="col-sm-12 col-md-4 d-flex flex-column">
-                <img src="img/Company/About/icon_customer.svg" alt="customer" class="icon">
+                <img src="<?= $base_prefix ?>img/Company/About/icon_customer.svg" alt="customer" class="icon">
                 <h5>Customer Centred Approach</h5>
                 <p class="mb-0 mt-auto">We build lasting partnerships, tailoring our solutions to your unique needs.</p>
             </div>
@@ -158,7 +158,7 @@
 
         <div class="container">
             <div class="banner-container" style="min-height: 0px;">
-                <img src="img/Company/About/map.jpg" alt="location" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Company/About/map.jpg" alt="location" class="img-fluid">
             </div>
         </div>
 

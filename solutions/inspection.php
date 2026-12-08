@@ -22,7 +22,7 @@
                 <h3 class="solution-banner-text mb-0">CS Metal’s comprehensive inspection process integrates advanced technologies to ensure the highest quality standards throughout production. The GOM Scan facilitates early defect detection, while the Inspector CMM provides precise dimensional measurements. The Spectralight QC machine guarantees color consistency, and the QMS software offers real-time tracking and traceability. Together, these innovative tools ensure rigorous quality control from initial inspection to final production, reflecting CS Metal’s unwavering commitment to excellence in manufacturing.</h3>
             </div>
             <div class="col-md-4 py-0">
-                <img src="img/Solution/inspection/inspection_main.jpg" alt="Inspection Banner" class="image solution-banner scroll2moveup">
+                <img src="<?= $base_prefix ?>img/Solution/inspection/inspection_main.jpg" alt="Inspection Banner" class="image solution-banner scroll2moveup">
             </div>
         </div>
     </div>
@@ -57,11 +57,11 @@
                 </div>
 
                 <div class="col-6 col-lg-4 py-0 solution-image-1">
-                    <img src="img/Solution/inspection/img_inspection_1.jpg" alt="product 1" class="image scroll2movedown-lg solutions-img1-margin">
+                    <img src="<?= $base_prefix ?>img/Solution/inspection/img_inspection_1.jpg" alt="product 1" class="image scroll2movedown-lg solutions-img1-margin">
                 </div>
 
                 <div class="col-6 col-lg-4 py-0 solution-image-2 pb-0">
-                    <img src="img/Solution/inspection/img_inspection_2.jpg" alt="product 2" class="image scroll2moveup-lg solutions-img2-margin">
+                    <img src="<?= $base_prefix ?>img/Solution/inspection/img_inspection_2.jpg" alt="product 2" class="image scroll2moveup-lg solutions-img2-margin">
                 </div>
             </div>
         </div>
@@ -75,7 +75,7 @@
             <div class="title section-padding">PRECISE DIMENSIONAL MEASUREMENT</div>
             <div class="video-container">
                 <video class="video" width="100%" controls muted preload="metadata" poster="img/Solution/inspection/video_thumbnail_1.png">
-                    <source src="video/CSMetal_PreciseDimensionalMeasurement_web_1080p.mp4" type="video/mp4">
+                    <source src="<?= $base_prefix ?>video/CSMetal_PreciseDimensionalMeasurement_web_1080p.mp4" type="video/mp4">
                 </video>
             </div>
         </div>
@@ -113,7 +113,7 @@
             </div>
 
             <div class="banner-container">
-                <img src="img/Solution/inspection/img_inspection_3.jpg" alt="Spectralight" class="banner" style="object-position: 10% center;">
+                <img src="<?= $base_prefix ?>img/Solution/inspection/img_inspection_3.jpg" alt="Spectralight" class="banner" style="object-position: 10% center;">
             </div>
         </div>
 
@@ -144,7 +144,7 @@
             <div class="title section-padding">HIGH STANDARDS OF QUALITY & ACCOUNTABILITY</div>
             <div class="video-container">
                 <video class="video" width="100%" controls muted poster="img/Solution/inspection/video_thumbnail_2.png" preload="metadata">
-                    <source src="video/CSMetal_QMS_web_1080p.mp4" type="video/mp4">
+                    <source src="<?= $base_prefix ?>video/CSMetal_QMS_web_1080p.mp4" type="video/mp4">
                 </video>
             </div>
         </div>

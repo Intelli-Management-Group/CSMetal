@@ -5,7 +5,7 @@
     <?php include '../inc/HTMLhead.php'; ?>
     <title>CS Metal History | Precision Metal Fabrication Since 1981 </title>
     <meta name="description" content="Explore CS Metal's history, from our founding in 1981 to our evolution into a global leader in precision metal fabrication, driven by a commitment to quality.">
-    <link rel="stylesheet" href="css/history.css">
+    <link rel="stylesheet" href="<?= $base_prefix ?>css/history.css">
 </head>
 
 <body>
@@ -229,7 +229,7 @@
     </div>
 
     <?php include '../inc/footer.php'; ?>
-    <script src="js/history.js"></script>
+    <script src="<?= $base_prefix ?>js/history.js"></script>
 </body>
 
 </html>

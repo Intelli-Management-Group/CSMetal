@@ -23,7 +23,7 @@
 
     <!-- banner -->
     <div class="banner-container" style="z-index: -1;">
-        <img src="img/Product/Manifold/banner_product_manifold.jpg" alt="Home Banner" class="banner" style="object-position: 60% center;">
+        <img src="<?= $base_prefix ?>img/Product/Manifold/banner_product_manifold.jpg" alt="Home Banner" class="banner" style="object-position: 60% center;">
     </div>
 
     <div class="container">
@@ -40,23 +40,23 @@
 
         <div class="slick-container">
             <div>
-                <img src="img/Product/Manifold/img_manifold_1.jpg" alt="Image 1">
+                <img src="<?= $base_prefix ?>img/Product/Manifold/img_manifold_1.jpg" alt="Image 1">
             </div>
             <div>
-                <img src="img/Product/Manifold/img_manifold_2.jpg" alt="Image 2">
+                <img src="<?= $base_prefix ?>img/Product/Manifold/img_manifold_2.jpg" alt="Image 2">
             </div>
             <div>
-                <img src="img/Product/Manifold/img_manifold_3.jpg" alt="Image 3">
+                <img src="<?= $base_prefix ?>img/Product/Manifold/img_manifold_3.jpg" alt="Image 3">
             </div>
             <div>
-                <img src="img/Product/Manifold/img_manifold_4.jpg" alt="Image 4">
+                <img src="<?= $base_prefix ?>img/Product/Manifold/img_manifold_4.jpg" alt="Image 4">
             </div>
         </div>
 
         <!-- Become a customer -->
         <div class="row section-padding padding-top padding-bottom pl-0 pr-0">
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center pt-0">
-                <img src="img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
             </div>
 
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center px-sm-5 pb-0">

@@ -26,7 +26,7 @@
 
     <!-- banner -->
     <div class="banner-container" style="z-index: -1;">
-        <img src="img/Product/Diecast/banner_product_diecast.jpg" alt="Home Banner" class="banner">
+        <img src="<?= $base_prefix ?>img/Product/Diecast/banner_product_diecast.jpg" alt="Home Banner" class="banner">
     </div>
 
     <div class="container">
@@ -50,16 +50,16 @@
 
         <div class="row section-padding py-0">
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_1.jpg" alt="diecast_1" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_1.jpg" alt="diecast_1" class="products-image">
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_2.jpg" alt="diecast_2" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_2.jpg" alt="diecast_2" class="products-image">
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_3.jpg" alt="diecast_3" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_3.jpg" alt="diecast_3" class="products-image">
             </div>
 
             <div class="col-12 p-0 horizontal-line">
@@ -67,16 +67,16 @@
             </div>
 
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_4.jpg" alt="diecast_4" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_4.jpg" alt="diecast_4" class="products-image">
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_5.jpg" alt="diecast_5" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_5.jpg" alt="diecast_5" class="products-image">
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_6.jpg" alt="diecast_6" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_6.jpg" alt="diecast_6" class="products-image">
             </div>
         </div>
     </div>
@@ -103,32 +103,32 @@
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_7.jpg" alt="diecast_7" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_7.jpg" alt="diecast_7" class="products-image">
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_8.jpg" alt="diecast_8" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_8.jpg" alt="diecast_8" class="products-image">
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_9.jpg" alt="diecast_9" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_9.jpg" alt="diecast_9" class="products-image">
             </div>
 
             <div class="col-12 p-0 horizontal-line">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_10.jpg" alt="diecast_10" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_10.jpg" alt="diecast_10" class="products-image">
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_11.jpg" alt="diecast_11" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_11.jpg" alt="diecast_11" class="products-image">
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_12.jpg" alt="diecast_12" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_12.jpg" alt="diecast_12" class="products-image">
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
@@ -138,16 +138,16 @@
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_13.jpg" alt="diecast_13" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_13.jpg" alt="diecast_13" class="products-image">
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_14.jpg" alt="diecast_14" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_14.jpg" alt="diecast_14" class="products-image">
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Diecast/img_diecast_15.jpg" alt="diecast_15" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Diecast/img_diecast_15.jpg" alt="diecast_15" class="products-image">
             </div>
             <div class="col-12 p-0 horizontal-line">
                 <hr>
@@ -164,7 +164,7 @@
         <div class="line line-right"></div>
         <div class="row section-padding padding-top padding-bottom pl-0 pr-0">
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center pt-0">
-                <img src="img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
             </div>
 
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center px-sm-5 pb-0">
@@ -178,7 +178,7 @@
         </div>
     </div>
 
-    <script src="js/showMore.js"></script>
+    <script src="<?= $base_prefix ?>js/showMore.js"></script>
     <?php include '../inc/footer.php'; ?>
 </body>
 

@@ -1,6 +1,17 @@
 <?php
 define('SECURE_ACCESS', true);
 
+if (session_status() !== PHP_SESSION_ACTIVE) {
+    session_start();
+}
+
+if (empty($_SESSION['contact_csrf'])) {
+    $_SESSION['contact_csrf'] = bin2hex(random_bytes(32));
+}
+if (empty($_SESSION['contact_form_started'])) {
+    $_SESSION['contact_form_started'] = time();
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     include 'submit-form.php';
 }
@@ -105,6 +116,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <input type="hidden" name="form_id" value="cf6c9c3">
                         <input type="hidden" name="referer_title" value="Contact Us">
                         <input type="hidden" name="queried_id" value="133">
+                        <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($_SESSION['contact_csrf'], ENT_QUOTES, 'UTF-8') ?>">
+                        <div style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+                            <label for="website">Website</label>
+                            <input type="text" name="website" id="website" tabindex="-1" autocomplete="off">
+                        </div>
                         <div class="elementor-form-fields-wrapper elementor-labels-above">
                             <div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-first_name elementor-col-50 elementor-field-required">
                                 <label for="first_name" class="elementor-field-label">First Name </label>
@@ -116,7 +132,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             </div>
                             <div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50">
                                 <label for="email" class="elementor-field-label">Email Address </label>
-                                <input size="1" type="email" name="form_fields[email]" id="email" class="elementor-field elementor-size-md elementor-field-textual">
+                                <input size="1" type="email" name="form_fields[email]" id="email" class="elementor-field elementor-size-md elementor-field-textual" required="required" aria-required="true">
                             </div>
                             <div class="elementor-field-type-tel elementor-field-group elementor-column elementor-field-group-tel elementor-col-50 elementor-field-required">
                                 <label for="tel" class="elementor-field-label">Phone Number </label>

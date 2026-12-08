@@ -21,7 +21,7 @@
 
     <!-- banner -->
     <div class="banner-container" style="z-index: -1;">
-        <img src="img/Product/OEM/banner_product_oem.jpg" alt="Home Banner" class="banner" style="object-position: 30% center;">
+        <img src="<?= $base_prefix ?>img/Product/OEM/banner_product_oem.jpg" alt="Home Banner" class="banner" style="object-position: 30% center;">
     </div>
 
     <!-- Intro Section -->
@@ -45,18 +45,18 @@
 
         <div class="row section-padding py-0">
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/OEM/img_1.jpg" alt="oem 1" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/OEM/img_1.jpg" alt="oem 1" class="products-image">
                 <p class="product-name">Thierry Mugler Perfume Refill Machine</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/OEM/img_2.jpg" alt="oem 2" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/OEM/img_2.jpg" alt="oem 2" class="products-image">
                 <p class="product-name">Georg Jensen Candle Holder</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/OEM/img_3.jpg" alt="oem 3" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/OEM/img_3.jpg" alt="oem 3" class="products-image">
                 <p class="product-name">Victoria’s Secret Candle Holder</p>
             </div>
 
@@ -65,18 +65,18 @@
             </div>
 
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/OEM/img_4.jpg" alt="oem 4" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/OEM/img_4.jpg" alt="oem 4" class="products-image">
                 <p class="product-name">Christian Dior Light Box Shelf</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/OEM/img_5.jpg" alt="oem 5" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/OEM/img_5.jpg" alt="oem 5" class="products-image">
                 <p class="product-name">MISSONI</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/OEM/img_6.jpg" alt="oem 6" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/OEM/img_6.jpg" alt="oem 6" class="products-image">
                 <p class="product-name">Kitchen Utensils</p>
             </div>
         </div>
@@ -104,18 +104,18 @@
                     <hr>
                 </div>
                 <div class="col-6 col-md-4 p-0">
-                    <img src="img/Product/OEM/img_7.jpg" alt="oem 7" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_7.jpg" alt="oem 7" class="products-image">
                     <p class="product-name">Bike Stand</p>
                 </div>
                 <div class="col-6 col-md-4 p-0">
-                    <img src="img/Product/OEM/img_8.jpg" alt="oem 8" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_8.jpg" alt="oem 8" class="products-image">
                     <p class="product-name">Elastic Band Piercing</p>
                 </div>
                 <div class="col-12 p-0 horizontal-line-md">
                     <hr>
                 </div>
                 <div class="col-6 col-md-4 p-0">
-                    <img src="img/Product/OEM/img_9.jpg" alt="oem 9" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_9.jpg" alt="oem 9" class="products-image">
                     <p class="product-name">BEER KOBO</p>
                 </div>
                 <div class="col-12 p-0 horizontal-line">
@@ -130,7 +130,7 @@
             <div class="line-1-2-md"></div>
             <div class="row section-padding py-0 hidden-content" style="display: none;">
                 <div class="col-6 col-md-4 p-0 last-row-single-product">
-                    <img src="img/Product/OEM/img_10.jpg" alt="oem 10" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_10.jpg" alt="oem 10" class="products-image">
                     <p class="product-name">Others</p>
                 </div>
                 <div class="col-12 p-0 horizontal-line-md">
@@ -158,18 +158,18 @@
                     <hr>
                 </div>
                 <div class="col-6 col-md-4 p-0">
-                    <img src="img/Product/OEM/img_7.jpg" alt="oem 7" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_7.jpg" alt="oem 7" class="products-image">
                     <p class="product-name">Bike Stand</p>
                 </div>
                 <div class="col-6 col-md-4 p-0">
-                    <img src="img/Product/OEM/img_8.jpg" alt="oem 8" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_8.jpg" alt="oem 8" class="products-image">
                     <p class="product-name">Elastic Band Piercing</p>
                 </div>
                 <div class="col-12 p-0 horizontal-line-md">
                     <hr>
                 </div>
                 <div class="col-6 col-md-4 p-0">
-                    <img src="img/Product/OEM/img_9.jpg" alt="oem 9" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_9.jpg" alt="oem 9" class="products-image">
                     <p class="product-name">BEER KOBO</p>
                 </div>
                 <div class="col-12 p-0 horizontal-line">
@@ -177,7 +177,7 @@
                 </div>
 
                 <div class="col-6 col-md-4 p-0 last-row-single-product">
-                    <img src="img/Product/OEM/img_10.jpg" alt="oem 10" class="products-image">
+                    <img src="<?= $base_prefix ?>img/Product/OEM/img_10.jpg" alt="oem 10" class="products-image">
                     <p class="product-name">Others</p>
                 </div>
                 <div class="col-12 p-0 horizontal-line-md">
@@ -196,7 +196,7 @@
         <div class="line line-right"></div>
         <div class="row section-padding padding-top padding-bottom pl-0 pr-0">
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center pt-0">
-                <img src="img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
             </div>
 
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center px-sm-5 pb-0">
@@ -210,7 +210,7 @@
         </div>
     </div>
 
-    <script src="js/showMore.js"></script>
+    <script src="<?= $base_prefix ?>js/showMore.js"></script>
     <?php include '../inc/footer.php'; ?>
 </body>
 

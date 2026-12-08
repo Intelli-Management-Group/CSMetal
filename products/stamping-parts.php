@@ -21,7 +21,7 @@
 
     <!-- banner -->
     <div class="banner-container" style="z-index: -1;">
-        <img src="img/Product/Stamping/banner_product_stamping.jpg" alt="Home Banner" class="banner" style="object-position: 35% center;">
+        <img src="<?= $base_prefix ?>img/Product/Stamping/banner_product_stamping.jpg" alt="Home Banner" class="banner" style="object-position: 35% center;">
     </div>
 
     <!-- Intro Section -->
@@ -45,18 +45,18 @@
 
         <div class="row section-padding py-0">
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_hinge.jpg" alt="hinge" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_hinge.jpg" alt="hinge" class="products-image">
                 <p class="product-name">Hinges</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_bracket.jpg" alt="bracket" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_bracket.jpg" alt="bracket" class="products-image">
                 <p class="product-name">Brackets</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_wire_mesh.jpg" alt="wire mesh" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_wire_mesh.jpg" alt="wire mesh" class="products-image">
                 <p class="product-name">Wire Mesh</p>
             </div>
 
@@ -65,18 +65,18 @@
             </div>
 
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_hood_fan.jpg" alt="hood fan" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_hood_fan.jpg" alt="hood fan" class="products-image">
                 <p class="product-name">Hood Fan Accessory</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_stamping.jpg" alt="stamping" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_stamping.jpg" alt="stamping" class="products-image">
                 <p class="product-name">Stamping Parts</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_aluminum.jpg" alt="aluminum" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_aluminum.jpg" alt="aluminum" class="products-image">
                 <p class="product-name">Aluminum Stamping Parts</p>
             </div>
         </div>
@@ -104,18 +104,18 @@
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_chassis.jpg" alt="chassis" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_chassis.jpg" alt="chassis" class="products-image">
                 <p class="product-name">Chassis Stamping</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_panels.jpg" alt="panels" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_panels.jpg" alt="panels" class="products-image">
                 <p class="product-name">Stamping Panels</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_rings.jpg" alt="rings" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_rings.jpg" alt="rings" class="products-image">
                 <p class="product-name">Rings</p>
             </div>
 
@@ -123,18 +123,18 @@
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_cooktop.jpg" alt="cooktop" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_cooktop.jpg" alt="cooktop" class="products-image">
                 <p class="product-name">Stamping Cooktop</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_drip_bowl.jpg" alt="drip bowl" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_drip_bowl.jpg" alt="drip bowl" class="products-image">
                 <p class="product-name">Stamping Drip Bowl</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Stamping/img_vent.jpg" alt="vent" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_vent.jpg" alt="vent" class="products-image">
                 <p class="product-name">Stamping Vent Trim</p>
             </div>
 
@@ -153,7 +153,7 @@
         <div class="line line-right"></div>
         <div class="row section-padding padding-top padding-bottom pl-0 pr-0">
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center pt-0">
-                <img src="img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
             </div>
 
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center px-sm-5 pb-0">
@@ -167,7 +167,7 @@
         </div>
     </div>
 
-    <script src="js/showMore.js"></script>
+    <script src="<?= $base_prefix ?>js/showMore.js"></script>
     <?php include '../inc/footer.php'; ?>
 </body>
 

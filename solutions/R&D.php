@@ -73,7 +73,7 @@
                     </div>
                 </div>
                 <div class="col-xl-7 col-lg-6 d-flex align-items-center justify-content-center">
-                    <img src="img/Solution/R&D/img_1.png" alt="R&D" class="img-fluid">
+                    <img src="<?= $base_prefix ?>img/Solution/R&D/img_1.png" alt="R&D" class="img-fluid">
                 </div>
             </div>
         </div>
@@ -100,7 +100,7 @@
             </div>
 
             <div class="col-md-8">
-                <img src="img/Solution/R&D/CS_Flowchart_apqp.png" alt="apqp" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Solution/R&D/CS_Flowchart_apqp.png" alt="apqp" class="img-fluid">
             </div>
         </div>
     </div>
@@ -111,7 +111,7 @@
         <div class="line line-right"></div>
         <div class="row section-padding py-0">
             <div class="col-md-8 px-0">
-                <img src="img/Solution/R&D/cs_flowchart_npi.png" alt="new product introduction" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Solution/R&D/cs_flowchart_npi.png" alt="new product introduction" class="img-fluid">
             </div>
 
             <div class="col-md-4 d-flex align-items-center">
@@ -136,7 +136,7 @@
         <div class="row section-padding">
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Solution/R&D/icon_end-to-end.svg" alt="End-to-End Innovation" class="icon">
+                    <img src="<?= $base_prefix ?>img/Solution/R&D/icon_end-to-end.svg" alt="End-to-End Innovation" class="icon">
                     <h5>End-to-End Innovation</h5>
                     <p>From prototyping to mass production, we handle it all.</p>
                 </div>
@@ -144,7 +144,7 @@
 
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Solution/R&D/icon_frameworks.svg" alt="APQP & NPI Frameworks" class="icon">
+                    <img src="<?= $base_prefix ?>img/Solution/R&D/icon_frameworks.svg" alt="APQP & NPI Frameworks" class="icon">
                     <h5>APQP & NPI Frameworks</h5>
                     <p>Mitigate risks and ensure compliance.</p>
                 </div>
@@ -152,7 +152,7 @@
 
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Solution/R&D/icon_scalable.svg" alt="Scalable Solutions" class="icon">
+                    <img src="<?= $base_prefix ?>img/Solution/R&D/icon_scalable.svg" alt="Scalable Solutions" class="icon">
                     <h5>Scalable Solutions</h5>
                     <p>Custom machining for complex designs.</p>
                 </div>

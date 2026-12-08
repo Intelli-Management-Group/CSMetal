@@ -1,4 +1,11 @@
 <footer style="background-color:black;">
+    <?php
+    $project_root = rtrim(str_replace('\\', '/', realpath(dirname(__DIR__))), '/');
+    $script_directory = rtrim(str_replace('\\', '/', realpath(dirname($_SERVER['SCRIPT_FILENAME']))), '/');
+    $relative_directory = trim(substr($script_directory, strlen($project_root)), '/');
+    $directory_depth = $relative_directory === '' ? 0 : substr_count($relative_directory, '/') + 1;
+    $base_prefix = str_repeat('../', $directory_depth);
+    ?>
     <div class="container">
         <div class="footer">
             <div class="row section-padding" style="padding-top: 50px; padding-bottom: 50px;">
@@ -31,9 +38,9 @@
                 <div class="col-12 p-sm-0 py-0">
                     <nav>
                         <ul class="terms">
-                            <li class="ml-0">© <?php echo Date('Y'); ?> <a href="index.php">CS Metal</a></li>
-                            <li><a href="terms.php">Terms of Use</a></li>
-                            <li><a href="privacy.php">Privacy Policy</a></li>
+                            <li class="ml-0">© <?php echo Date('Y'); ?> <a href="<?= $base_prefix ?>index.php">CS Metal</a></li>
+                            <li><a href="<?= $base_prefix ?>terms.php">Terms of Use</a></li>
+                            <li><a href="<?= $base_prefix ?>privacy.php">Privacy Policy</a></li>
                         </ul>
                     </nav>
                 </div>

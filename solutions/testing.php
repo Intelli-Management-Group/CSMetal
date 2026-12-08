@@ -22,7 +22,7 @@
                 <h3 class="solution-banner-text mb-0">CS Metal’s testing solutions ensure product quality and reliability. The Metal Hardness Measurement Machine provides precise hardness testing across multiple scales for validation. The Push-Pull Force Test evaluates the strength of connections in metal components, exceeding 1500 lbs of push force. The Transportation Compression Test simulates transit conditions to assess durability, while the Vibration Test evaluates resilience against shipping vibrations. Together, these methods enhance product integrity and customer satisfaction.</h3>
             </div>
             <div class="col-md-4 py-0">
-                <img src="img/Solution/testing/testing_main.jpg" alt="Inspection Banner" class="image solution-banner scroll2moveup">
+                <img src="<?= $base_prefix ?>img/Solution/testing/testing_main.jpg" alt="Inspection Banner" class="image solution-banner scroll2moveup">
             </div>
         </div>
     </div>
@@ -59,11 +59,11 @@
                 </div>
 
                 <div class="col-6 col-lg-4 py-0 solution-image-1">
-                    <img src="img/Solution/testing/img_testing_1.jpg" alt="product 1" class="image scroll2movedown-lg solutions-img1-margin">
+                    <img src="<?= $base_prefix ?>img/Solution/testing/img_testing_1.jpg" alt="product 1" class="image scroll2movedown-lg solutions-img1-margin">
                 </div>
 
                 <div class="col-6 col-lg-4 py-0 solution-image-2 padding-bottom-md-25">
-                    <img src="img/Solution/testing/img_testing_2.jpg" alt="product 2" class="image scroll2moveup-lg solutions-img2-margin">
+                    <img src="<?= $base_prefix ?>img/Solution/testing/img_testing_2.jpg" alt="product 2" class="image scroll2moveup-lg solutions-img2-margin">
                 </div>
             </div>
         </div>
@@ -76,7 +76,7 @@
         <div class="section-padding-lg pb-0">
             <div class="row intro-container">
                 <div class="col-lg-6 pl-lg-0 d-flex align-items-center justify-content-center pb-0 padding-top-md-50">
-                    <img src="img/Solution/testing/img_testing_3.jpg" alt="Push-Pull Force Test" class="image">
+                    <img src="<?= $base_prefix ?>img/Solution/testing/img_testing_3.jpg" alt="Push-Pull Force Test" class="image">
                 </div>
 
                 <div class="col-lg-6 d-flex align-items-center justify-content-center py-0">
@@ -108,7 +108,7 @@
                 </div>
 
                 <div class="col-lg-6 pl-lg-0 d-flex align-items-center justify-content-center pb-0 pt-lg-0 pt-5">
-                    <img src="img/Solution/testing/img_testing_5.jpg" alt="finish testing" class="image">
+                    <img src="<?= $base_prefix ?>img/Solution/testing/img_testing_5.jpg" alt="finish testing" class="image">
                 </div>
             </div>
         </div>
@@ -124,7 +124,7 @@
             </div>
 
             <div class="banner-container">
-                <img src="img/Solution/testing/img_testing_4.jpg" alt="Spectralight" class="banner">
+                <img src="<?= $base_prefix ?>img/Solution/testing/img_testing_4.jpg" alt="Spectralight" class="banner">
             </div>
         </div>
 
@@ -155,7 +155,7 @@
             <div class="title section-padding">Transportation Vibration Test</div>
             <div class="video-container">
                 <video class="video" width="100%" controls muted poster="img/Solution/testing/video_thumbnail.png" preload="metadata">
-                    <source src="video/CSMetal_TransportationVibrationTest_web_1080p.mp4" type="video/mp4">
+                    <source src="<?= $base_prefix ?>video/CSMetal_TransportationVibrationTest_web_1080p.mp4" type="video/mp4">
                 </video>
             </div>
         </div>

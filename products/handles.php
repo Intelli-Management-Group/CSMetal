@@ -21,7 +21,7 @@
 
     <!-- banner -->
     <div class="banner-container" style="z-index: -1;">
-        <img src="img/Product/Handle/banner_product_handles.jpg" alt="Home Banner" class="banner" style="object-position: 75% center;">
+        <img src="<?= $base_prefix ?>img/Product/Handle/banner_product_handles.jpg" alt="Home Banner" class="banner" style="object-position: 75% center;">
     </div>
 
     <!-- Intro Section -->
@@ -45,18 +45,18 @@
 
         <div class="row section-padding py-0">
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_tubular.jpg" alt="tubular" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_tubular.jpg" alt="tubular" class="products-image">
                 <p class="product-name">Tubular Handles</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_standoff.jpg" alt="standoff" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_standoff.jpg" alt="standoff" class="products-image">
                 <p class="product-name">Handles with Standoff</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_color.jpg" alt="handle_color" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_color.jpg" alt="handle_color" class="products-image">
                 <p class="product-name">Color Handles</p>
             </div>
 
@@ -65,18 +65,18 @@
             </div>
 
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_hydroforming.jpg" alt="hydroforming" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_hydroforming.jpg" alt="hydroforming" class="products-image">
                 <p class="product-name">Hydro-Forming Handles</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_crs.jpg" alt="crs" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_crs.jpg" alt="crs" class="products-image">
                 <p class="product-name">Printing CRS Handles</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_brush.jpg" alt="brush" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_brush.jpg" alt="brush" class="products-image">
                 <p class="product-name">Handles with Brush Finish</p>
             </div>
         </div>
@@ -104,11 +104,11 @@
                 <hr>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_mirror.jpg" alt="mirror" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_mirror.jpg" alt="mirror" class="products-image">
                 <p class="product-name">Handles with Mirror Finish</p>
             </div>
             <div class="col-6 col-md-4 p-0">
-                <img src="img/Product/Handle/img_handle_brush_mirror.jpg" alt="brush_mirror" class="products-image">
+                <img src="<?= $base_prefix ?>img/Product/Handle/img_handle_brush_mirror.jpg" alt="brush_mirror" class="products-image">
                 <p class="product-name">Handles with Brush & Mirror Finish</p>
             </div>
             <div class="col-12 p-0 horizontal-line-md">
@@ -127,7 +127,7 @@
         <div class="line line-right"></div>
         <div class="row section-padding padding-top padding-bottom pl-0 pr-0">
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center pt-0">
-                <img src="img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
             </div>
 
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center px-sm-5 pb-0">
@@ -141,7 +141,7 @@
         </div>
     </div>
 
-    <script src="js/showMore.js"></script>
+    <script src="<?= $base_prefix ?>js/showMore.js"></script>
     <?php include '../inc/footer.php'; ?>
 </body>
 

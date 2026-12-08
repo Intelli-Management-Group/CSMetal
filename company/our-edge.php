@@ -20,7 +20,7 @@
 
     <!-- banner -->
     <div class="banner-container" style="z-index: -1;">
-        <img src="img/Company/Our-Edge/banner_1.jpg" alt="our-edge-banner" class="banner" style="object-position: 25% center;">
+        <img src="<?= $base_prefix ?>img/Company/Our-Edge/banner_1.jpg" alt="our-edge-banner" class="banner" style="object-position: 25% center;">
     </div>
 
     <div class="container">
@@ -39,7 +39,7 @@
             <div class="col-md-4 pt-md-0">
                 <div class="product-wrap">
                     <div class="product-image-wrap">
-                        <img src="img/Company/Our-Edge/product_1.jpg" alt="production technology" class="img-fluid">
+                        <img src="<?= $base_prefix ?>img/Company/Our-Edge/product_1.jpg" alt="production technology" class="img-fluid">
                         <a class="image-arrow" href="solutions/machine.php">
                             <div><i class="fa-solid fa-arrow-right"></i></div>
                         </a>
@@ -52,7 +52,7 @@
             <div class="col-md-4 pt-md-0">
                 <div class="product-wrap">
                     <div class="product-image-wrap">
-                        <img src="img/Company/Our-Edge/product_2.jpg" alt="Fully equipped Lab" class="img-fluid">
+                        <img src="<?= $base_prefix ?>img/Company/Our-Edge/product_2.jpg" alt="Fully equipped Lab" class="img-fluid">
                         <a class="image-arrow" href="solutions/testing.php">
                             <div><i class="fa-solid fa-arrow-right"></i></div>
                         </a>
@@ -65,7 +65,7 @@
             <div class="col-md-4 pt-md-0">
                 <div class="product-wrap">
                     <div class="product-image-wrap">
-                        <img src="img/Company/Our-Edge/product_3.jpg" alt="Molds Production" class="img-fluid">
+                        <img src="<?= $base_prefix ?>img/Company/Our-Edge/product_3.jpg" alt="Molds Production" class="img-fluid">
                         <a class="image-arrow" href="solutions/mold&tool.php">
                             <div><i class="fa-solid fa-arrow-right"></i></div>
                         </a>
@@ -92,7 +92,7 @@
         <div class="row section-padding">
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Company/Our-Edge/icon_project_management.svg" alt="project management" class="icon">
+                    <img src="<?= $base_prefix ?>img/Company/Our-Edge/icon_project_management.svg" alt="project management" class="icon">
                     <h5>Project Management</h5>
                     <p>At CS Metal, project management is the cornerstone of our success. Guided by our core values—Innovation, Quality Excellence, and a Customer-Centered Approach—our project team is both supportive and flexible, ensuring your needs are met with precision and care.</p>
                     <a href="company/about.php#core-values" class="underline-link">Core Values &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
@@ -101,7 +101,7 @@
 
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Company/Our-Edge/icon_quality_qms.svg" alt="advanced management systems" class="icon">
+                    <img src="<?= $base_prefix ?>img/Company/Our-Edge/icon_quality_qms.svg" alt="advanced management systems" class="icon">
                     <h5>Advanced Management Systems</h5>
                     <p>Leveraging our cutting-edge Quality Management System (QMS), we deliver products of unmatched quality, achieving a defect rate of just 77 PPM (parts per million) since 2019. This commitment to excellence has earned the trust of global leaders like GE.</p>
                     <a href="solutions/inspection.php#qms" class="underline-link">QMS &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
@@ -110,7 +110,7 @@
 
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Company/Our-Edge/icon_service.svg" alt="global service & vision" class="icon">
+                    <img src="<?= $base_prefix ?>img/Company/Our-Edge/icon_service.svg" alt="global service & vision" class="icon">
                     <h5>Global Service & Vision</h5>
                     <p>Our reach extends across North America with dedicated sales representatives and warehouse ensuring seamless service and support wherever you are. Together, we’re shaping the future of metal solutions worldwide.</p>
                     <a href="company/about.php#locations" class="underline-link">Global Locations &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
@@ -119,7 +119,7 @@
 
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Company/Our-Edge/icon_expertise.svg" alt="expertise in metal fabrication" class="icon">
+                    <img src="<?= $base_prefix ?>img/Company/Our-Edge/icon_expertise.svg" alt="expertise in metal fabrication" class="icon">
                     <h5>Expertise in Metal Fabrication</h5>
                     <p>From innovative in-house design to exceptional OEM solutions, our team brings your unique ideas to life. Whether you’re envisioning something groundbreaking or need a custom solution, we’re here to make it happen. "Turning Your Vision into Reality."</p>
                     <a href="solutions/R&D.php" class="underline-link">R&D &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
@@ -128,7 +128,7 @@
 
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Company/Our-Edge/icon_integration.svg" alt="seamless integration" class="icon">
+                    <img src="<?= $base_prefix ?>img/Company/Our-Edge/icon_integration.svg" alt="seamless integration" class="icon">
                     <h5>Seamless Integration</h5>
                     <p>CS Metal collaborates with trusted partners in fields like plastic, die-cast, plating, painting, and coating. This network enables us to handle diverse tasks and design requirements, delivering integrated solutions with precision and efficiency, regardless of complexity.</p>
                     <a href="products.php" class="underline-link">Product Capabilities &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
@@ -137,7 +137,7 @@
 
             <div class="col-sm-12 col-md-4">
                 <div class="our-edge-wrap">
-                    <img src="img/Company/Our-Edge/icon_improvement.svg" alt="continuous improvement" class="icon">
+                    <img src="<?= $base_prefix ?>img/Company/Our-Edge/icon_improvement.svg" alt="continuous improvement" class="icon">
                     <h5>Continuous Improvement</h5>
                     <p>We are dedicated to progress, continuously investing in quality control software and proactive process improvements. Looking ahead, we’re planning to implement innovative new technologies and processes to remain leaders at the forefront of the industry.</p>
                     <a href="" class="underline-link">Future Plans &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
@@ -152,7 +152,7 @@
         <div class="line line-right"></div>
         <div class="row section-padding padding-top padding-bottom pl-0 pr-0">
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center pt-0">
-                <img src="img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
+                <img src="<?= $base_prefix ?>img/Product/Stamping/img_customer.png" alt="customer" class="img-fluid">
             </div>
 
             <div class="col-sm-12 col-md-12 col-lg-6 d-flex align-items-center px-sm-5 pb-0">

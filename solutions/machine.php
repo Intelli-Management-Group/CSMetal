@@ -22,7 +22,7 @@
                 <h3 class="solution-banner-text mb-0">CS Metal’s machine lineup offers advanced solutions for efficient, precise manufacturing. The Automated Tube Forming Machine enhances productivity and quality with real-time AI sorting. The 600 Ton Stamping Press provides powerful, low-defect stamping for large and complex parts. The LG 1370 Hartford CNC Lathe ensures precise tooling and machining versatility, while the Semi-Automatic Tube Forming Machine combines automation with flexibility, delivering scratch-free, high-quality tubes. These machines elevate manufacturing efficiency and quality.</h3>
             </div>
             <div class="col-md-4 py-0">
-                <img src="img/Solution/machine/machine_main.jpg" alt="Inspection Banner" class="image solution-banner scroll2moveup">
+                <img src="<?= $base_prefix ?>img/Solution/machine/machine_main.jpg" alt="Inspection Banner" class="image solution-banner scroll2moveup">
             </div>
         </div>
     </div>
@@ -35,7 +35,7 @@
             <div class="title section-padding">AUTOMATED TUBE FORMING MACHINE</div>
             <div class="video-container">
                 <video class="video" width="100%" controls muted poster="img/Solution/machine/video_thumbnail_1.png" preload="metadata">
-                    <source src="video/CSMetal_AutomatedTubeFormingMachine_web_1080p.mp4" type="video/mp4">
+                    <source src="<?= $base_prefix ?>video/CSMetal_AutomatedTubeFormingMachine_web_1080p.mp4" type="video/mp4">
                 </video>
             </div>
         </div>
@@ -91,11 +91,11 @@
                 </div>
 
                 <div class="col-6 col-lg-4 py-0 solution-image-1">
-                    <img src="img/Solution/machine/img_machine_1.jpg" alt="product 1" class="image scroll2movedown-lg machine-img1-margin">
+                    <img src="<?= $base_prefix ?>img/Solution/machine/img_machine_1.jpg" alt="product 1" class="image scroll2movedown-lg machine-img1-margin">
                 </div>
 
                 <div class="col-6 col-lg-4 py-0 solution-image-2 padding-bottom-md-25">
-                    <img src="img/Solution/machine/img_machine_2.jpg" alt="product 2" class="image scroll2moveup-lg machine-img2-margin">
+                    <img src="<?= $base_prefix ?>img/Solution/machine/img_machine_2.jpg" alt="product 2" class="image scroll2moveup-lg machine-img2-margin">
                 </div>
             </div>
         </div>
@@ -115,7 +115,7 @@
             </div>
 
             <div class="banner-container">
-                <img src="img/Solution/machine/img_machine_3.jpg" alt="LG 1370" class="banner" style="object-position: right center;">
+                <img src="<?= $base_prefix ?>img/Solution/machine/img_machine_3.jpg" alt="LG 1370" class="banner" style="object-position: right center;">
             </div>
         </div>
 
@@ -146,7 +146,7 @@
             <div class="title section-padding">Semi-Automatic Tube Forming Machine</div>
             <div class="video-container">
                 <video class="video" width="100%" controls muted poster="img/Solution/machine/video_thumbnail_2.png" preload="metadata">
-                    <source src="video/CSMetal_SemiAutomatedTubeFormingMachine_web_1080p.mp4" type="video/mp4">
+                    <source src="<?= $base_prefix ?>video/CSMetal_SemiAutomatedTubeFormingMachine_web_1080p.mp4" type="video/mp4">
                 </video>
             </div>
         </div>

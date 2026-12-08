@@ -16,7 +16,43 @@ function sanitizeInput($input)
     return htmlspecialchars(trim($input), ENT_QUOTES, 'UTF-8');
 }
 
+function removeHeaderBreaks($input)
+{
+    return preg_replace('/[\r\n]+/', ' ', trim($input));
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['form_fields'])) {
+    if (session_status() !== PHP_SESSION_ACTIVE) {
+        session_start();
+    }
+
+    $csrfToken = $_POST['csrf_token'] ?? '';
+    if (!isset($_SESSION['contact_csrf']) || !hash_equals($_SESSION['contact_csrf'], $csrfToken)) {
+        header('Location: ./contact.php?error=Invalid form session. Please refresh and try again.#form');
+        exit;
+    }
+
+    if (!empty($_POST['website'] ?? '')) {
+        header('Location: ./contact.php?success=Your message has been sent#form');
+        exit;
+    }
+
+    $elapsed = time() - (int) ($_SESSION['contact_form_started'] ?? 0);
+    if ($elapsed < 3) {
+        header('Location: ./contact.php?error=Please wait a moment before submitting.#form');
+        exit;
+    }
+
+    $now = time();
+    $_SESSION['contact_attempts'] = array_values(array_filter(
+        $_SESSION['contact_attempts'] ?? [],
+        static fn($timestamp) => $timestamp >= $now - 60
+    ));
+    if (count($_SESSION['contact_attempts']) >= 5) {
+        header('Location: ./contact.php?error=Too many submissions. Please try again later.#form');
+        exit;
+    }
+    $_SESSION['contact_attempts'][] = $now;
 
     // Extract and sanitize form data
     $fields = $_POST['form_fields'];
@@ -40,7 +76,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['form_fields'])) {
 
     // Email configuration
     $to = 'info@csmetal-int.com';
-    $subject = 'CS Metal Website Inquiry from ' . $firstName . ' ' . $lastName;
+    $subject = removeHeaderBreaks(
+        'CS Metal Website Inquiry from ' . strip_tags(html_entity_decode($firstName, ENT_QUOTES, 'UTF-8')) . ' ' .
+        strip_tags(html_entity_decode($lastName, ENT_QUOTES, 'UTF-8'))
+    );
 
     // Email body
     $emailBody = "
