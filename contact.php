@@ -5,10 +5,12 @@ if (session_status() !== PHP_SESSION_ACTIVE) {
     session_start();
 }
 
-if (empty($_SESSION['contact_csrf'])) {
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     $_SESSION['contact_csrf'] = bin2hex(random_bytes(32));
-}
-if (empty($_SESSION['contact_form_started'])) {
+    $captchaFirstNumber = random_int(1, 9);
+    $captchaSecondNumber = random_int(1, 9);
+    $_SESSION['contact_captcha_answer'] = (string) ($captchaFirstNumber + $captchaSecondNumber);
+    $_SESSION['contact_captcha_question'] = $captchaFirstNumber . ' + ' . $captchaSecondNumber;
     $_SESSION['contact_form_started'] = time();
 }
 
@@ -122,6 +124,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <input type="text" name="website" id="website" tabindex="-1" autocomplete="off">
                         </div>
                         <div class="elementor-form-fields-wrapper elementor-labels-above">
+                          
                             <div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-first_name elementor-col-50 elementor-field-required">
                                 <label for="first_name" class="elementor-field-label">First Name </label>
                                 <input size="1" type="text" name="form_fields[first_name]" id="first_name" class="elementor-field elementor-size-md elementor-field-textual" required="required" aria-required="true">
@@ -149,6 +152,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <div class="elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-messages elementor-col-100 elementor-field-required">
                                 <label for="messages" class="elementor-field-label">Messages </label>
                                 <textarea class="elementor-field-textual elementor-field elementor-size-md" name="form_fields[messages]" id="messages" rows="3" required="required" aria-required="true"></textarea>
+                            </div>
+                              <div class="elementor-field-group elementor-column elementor-col-100">
+                                <label for="captcha_answer" class="elementor-field-label">Security check: What is <?= htmlspecialchars($_SESSION['contact_captcha_question'], ENT_QUOTES, 'UTF-8') ?>?</label>
+                                <input type="number" name="captcha_answer" id="captcha_answer" class="elementor-field elementor-size-md elementor-field-textual" required aria-required="true" inputmode="numeric">
                             </div>
                             
                             <!-- Form Messages -->

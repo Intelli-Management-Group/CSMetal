@@ -37,6 +37,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['form_fields'])) {
         exit;
     }
 
+    $captchaAnswer = $_POST['captcha_answer'] ?? '';
+    if (
+        !is_string($captchaAnswer) ||
+        !isset($_SESSION['contact_captcha_answer']) ||
+        !hash_equals($_SESSION['contact_captcha_answer'], trim($captchaAnswer))
+    ) {
+        unset($_SESSION['contact_captcha_answer'], $_SESSION['contact_captcha_question'], $_SESSION['contact_form_started']);
+        header('Location: ./contact.php?error=Please answer the security check correctly.#form');
+        exit;
+    }
+
+    unset($_SESSION['contact_captcha_answer'], $_SESSION['contact_captcha_question']);
+
     $elapsed = time() - (int) ($_SESSION['contact_form_started'] ?? 0);
     if ($elapsed < 3) {
         header('Location: ./contact.php?error=Please wait a moment before submitting.#form');
